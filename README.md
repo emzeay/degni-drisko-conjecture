@@ -86,6 +86,10 @@ The folders of [GrayNecklaces/](GrayNecklaces/) follow the sections of the manus
 8. [Main.lean](GrayNecklaces/Main.lean) (Section 11): the induction that proves Conjecture 3.12.
 9. [OddPrime.lean](GrayNecklaces/OddPrime.lean) and [Corollaries/](GrayNecklaces/Corollaries/) (Section 12): odd prime lengths and Problems P17 and P13.
 
+## Related work
+
+Tuvi Etzion independently constructed optimal single-track Gray codes at every odd prime length using self-dual sequences. His [preliminary manuscript](https://github.com/etziontuvi/Optimal-single-track-Gray-codes) also announces a proof of the prime-length case of the Degni–Drisko conjecture, to appear in the full version.
+
 ## Attribution and license
 
 Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
