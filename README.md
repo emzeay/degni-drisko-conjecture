@@ -4,9 +4,9 @@ A proof of **Degni and Drisko's conjecture** on binary necklaces in reflected Gr
 
 This is a preliminary manuscript, an early draft shared for feedback. The exposition may change as the argument is revised and simplified. Lean's kernel has checked the formal proof with no hypotheses. External independent mathematical review has *not* been completed.
 
-The draft in [proof.pdf](proof.pdf) states the theorem and gives the mathematical proof. The verification commands and a guide to the Lean modules are below.
+The draft in [proof-ai-generated.pdf](proof-ai-generated.pdf) states the theorem and gives the mathematical proof. The verification commands and a guide to the Lean modules are below.
 
-**AI disclosure.** Various AI tools assisted with mathematical exploration, checking arguments, drafting the manuscript, and developing the Lean formalization.
+**AI disclosure.** The manuscript was generated with substantial AI assistance. AI tools also assisted with mathematical exploration, checking arguments, and developing the Lean formalization. Citations and attribution to prior work may be incomplete. Corrections and additional references are welcome.
 
 **Earlier release.** This supersedes [degni-drisko-odd-primes](https://github.com/emzeay/degni-drisko-odd-primes), an earlier proof of the odd-prime case that assumed two results of Tiozzo. Nothing here depends on it.
 
@@ -72,7 +72,7 @@ None of them takes a hypothesis. To trust the result, a reader checks the conclu
 
 ## Reading the proof
 
-Start with [proof.pdf](proof.pdf). Rotating a word acts on its rank by signed doubling, so a representative corresponds to a signed leader modulo $2^n\mp1$. Dyadic windows delete the non-leaders, and a cylinder lemma translates between windows and words. Two short lemmas about words give the facts about maximal windows. The survivors of the window sieve are the height-1 necklaces, and consecutive survivors reflect across their dyadic split, which a covering lemma for a capped tent map proves. Every other necklace lies in the block of a maximal window, which is the image of a shorter list under Degni and Drisko's substitution $f_\lambda$. A boundary lemma handles the steps into and out of each block, and the main theorem follows by induction on $n$.
+Start with [proof-ai-generated.pdf](proof-ai-generated.pdf). Rotating a word acts on its rank by signed doubling, so a representative corresponds to a signed leader modulo $2^n\mp1$. Dyadic windows delete the non-leaders, and a cylinder lemma translates between windows and words. Two short lemmas about words give the facts about maximal windows. The survivors of the window sieve are the height-1 necklaces, and consecutive survivors reflect across their dyadic split, which a covering lemma for a capped tent map proves. Every other necklace lies in the block of a maximal window, which is the image of a shorter list under Degni and Drisko's substitution $f_\lambda$. A boundary lemma handles the steps into and out of each block, and the main theorem follows by induction on $n$.
 
 The folders of [GrayNecklaces/](GrayNecklaces/) follow the sections of the manuscript, and each file's documentation gives the numbers of the lemmas it proves. They are listed below in the order Lean builds them, which differs slightly from the order of the sections.
 
