@@ -86,6 +86,8 @@ The folders of [GrayNecklaces/](GrayNecklaces/) follow the sections of the manus
 8. [Main.lean](GrayNecklaces/Main.lean) (Section 11): the induction that proves Conjecture 3.12.
 9. [OddPrime.lean](GrayNecklaces/OddPrime.lean) and [Corollaries/](GrayNecklaces/Corollaries/) (Section 12): odd prime lengths and Problems P17 and P13.
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
